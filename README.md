@@ -669,4 +669,87 @@ Key privacy considerations:
 
 **Solution:**
 
+```bash
+cd backend
+npm run dev
 ```
+
+Verify that the backend is available at:
+
+```text
+http://localhost:3000
+```
+
+### 2. Dashboard Shows No Activity
+
+**Possible causes:**
+- Desktop agent is not running.
+- Browser extension is not installed or enabled.
+- Device connection has not been established.
+- Activity events have not synchronized.
+
+**Solution:**
+- Verify that the monitoring component is running.
+- Check the device connection status.
+- Verify the server URL and device token.
+- Refresh the dashboard after synchronization.
+
+### 3. AI Assistant Is Not Responding
+
+**Possible cause:** Gemini API configuration is missing or invalid.
+
+**Solution:**
+- Verify `GEMINI_API_KEY` in `backend/.env`.
+- Restart the backend.
+- Check the backend logs for API errors.
+
+### 4. Google Sign-In Is Unavailable
+
+**Possible cause:** Google OAuth is not configured.
+
+**Solution:**
+- Configure `GOOGLE_CLIENT_ID`.
+- Verify the authorized JavaScript origins in Google Cloud Console.
+- Restart the backend.
+
+Email and password authentication can still be used without Google OAuth.
+
+### 5. Browser Extension Is Not Collecting Activity
+
+**Possible causes:**
+- Extension is disabled.
+- Extension permissions are unavailable.
+- The current page is a restricted browser-internal page.
+- The monitoring component is paused.
+
+**Solution:**
+- Open `chrome://extensions/`.
+- Ensure the extension is enabled.
+- Verify its configuration and device connection.
+
+---
+
+## Future Improvements
+
+Potential future enhancements for ChronoTrace include:
+
+- Advanced productivity pattern detection.
+- Improved automatic task and context classification.
+- Enhanced focus-session and interruption analysis.
+- Detailed weekly and monthly productivity reports.
+- Advanced activity visualization and analytics.
+- Improved cross-platform desktop monitoring.
+- Customizable privacy and data-retention settings.
+- Exportable productivity reports.
+- Enhanced AI-generated productivity recommendations.
+- Improved synchronization and scalable database storage.
+
+---
+
+## License
+
+Add the appropriate license information before distributing the project publicly.
+
+---
+
+**ChronoTrace – Understand Your Digital Time. Reconstruct Your Work. Improve Your Focus.**
